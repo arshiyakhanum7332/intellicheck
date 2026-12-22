@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pymongo
+python-dotenv
+pydantic
+pypdf
+python-docx
+scikit-learn
+sentence-transformers
